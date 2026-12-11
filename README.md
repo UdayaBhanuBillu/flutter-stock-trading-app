@@ -73,7 +73,6 @@ A stock trading application developed using Flutter and Dart. This app allows us
 
 ## Project Structure
 
-```text
 lib/
   ├── main.dart
   ├── models/
@@ -85,13 +84,12 @@ assets/
 test/
 pubspec.yaml
 README.md
-```
 
-*The folder structure above is a general overview; actual folders may vary.*
+
 
 ## Demo Video
 
-[Add your application demo video link here]
+outputdemoapp
 
 ## GitHub Repository
 
