@@ -89,7 +89,7 @@ README.md
 
 ## Demo Video
 
-outputdemoapp
+https://github.com/UdayaBhanuBillu/flutter-stock-trading-app/blob/main/outputdemoapp1.mp4
 
 ## GitHub Repository
 
