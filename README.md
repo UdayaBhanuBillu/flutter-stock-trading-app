@@ -1,16 +1,49 @@
-# atradeassessment
+# Flutter Stock Trading Application
 
-A new Flutter project.
+## Project Overview
+A Flutter-based stock trading application that simulates stock market trading. Users can track stock prices, manage watchlists, place buy and sell orders, and monitor their portfolio.
 
-## Getting Started
+## Features
+- **Live Prices:** Displays 10 stocks with LTP, price change, and percentage change.
+- **Watchlist:** Create, rename, delete, add, remove, and reorder stocks.
+- **Buy & Sell:** Place simulated market orders with wallet and quantity validation.
+- **Holdings:** View purchased stocks, quantity, average price, current value, and profit/loss.
+- **Order History:** View previous buy and sell orders.
+- **Data Persistence:** Saves application data using SharedPreferences.
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- ValueNotifier
+- SharedPreferences
 
-A few resources to get you started if this is your first Flutter project:
+## Installation & Setup
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+**1. Clone the repository**
+```bash
+git clone https://github.com/UdayaBhanuBillu/flutter-stock-trading-app.git
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+**2. Navigate to the project**
+```bash
+cd flutter-stock-trading-app
+```
+
+**3. Install dependencies**
+```bash
+flutter pub get
+```
+
+**4. Run the application**
+```bash
+flutter run
+```
+
+## GitHub Repository
+https://github.com/UdayaBhanuBillu/flutter-stock-trading-app
+
+## Demo Video
+Add your Loom or screen recording link here.
+
+## Disclaimer
+This application is for educational purposes only and uses simulated stock market data. It does not perform real stock market transactions.
